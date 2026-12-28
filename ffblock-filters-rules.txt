@@ -1,6 +1,5 @@
 ! Title: Block some ads and intrusive banners on FFXIV community sites like fflogs and tomestone.
-||assets.rpglogs.com/img/ff/fallback/*.png?v=1$image
-||assets.rpglogs.com/img/ff/featured-article-fallback.jpg$image
+! 2025-12-28 23:50 https://www.fflogs.com
 www.fflogs.com###top-banner-fallback > [href="/subscribe"]
 www.fflogs.com###right-vertical-banner
 www.fflogs.com###top-banner-fallback
@@ -14,10 +13,22 @@ www.fflogs.com##.a52596fdd--characterGear.a52596fdd
 www.fflogs.com##.content-sidebar
 www.fflogs.com###right-ad-box
 www.fflogs.com###tile-content-ap
+assets.rpglogs.com/img/ff/fallback/sidebar-wide.png?v=1$image
+assets.rpglogs.com/img/ff/fallback/banner.png?v=1$image
+||assets.rpglogs.com/img/ff/fallback/*.png?v=1$image
+||assets.rpglogs.com/img/ff/featured-article-fallback.jpg$image
+
+! 2025-12-28 23:50 https://forum.square-enix.com
 ||forum.square-enix.com/ffxiv/images/template/common/footer/bg.png$image
+
+! 2025-12-28 23:50 https://tomestone.gg
 tomestone.gg##.bottom-1.sticky.mx-auto.justify-center.flex-col.md\:flex.hidden.mt-5.bg-\[var\(--color-primary-800\)\].p-2.rounded-lg
 tomestone.gg##.\32 xl\:flex.hidden.my-2.top-3.flex-col.box-content.items-center.bg-\[var\(--color-primary-800\)\].self-start.sticky.p-2.mt-5.mr-5.rounded-lg
+
+! 2025-12-28 23:50 https://ffxivstrats.io
 ||ffxiv.sgp1.cdn.digitaloceanspaces.com/sellingout.webp$image
+
+! 2025-12-28 23:50 Credit Card Skimmers
 ||wbt.com.au^
 ||wbtools.com.au^
 ||jcs-wbt.com.au^
